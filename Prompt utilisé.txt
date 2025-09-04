@@ -1,0 +1,2 @@
+ Parcours le code du début à la fin de sorte à faire l'inventaire des différentes erreurs qu'il comportent et des bugs qui pourraient être occasionnés.
+Corrige les erreurs et les bugs que tu as énumérer puis rends les boutons actifs tout en veillant à la responsivité du site et génère un composant de bouton réutilisable en JS.
